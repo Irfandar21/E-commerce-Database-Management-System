@@ -116,7 +116,7 @@ created_at|	TIMESTAMP|	Product listing time (default: current timestamp)|
 Query:
 SELECT DATE(created_at) AS registration_date, COUNT(customer_id) AS total_customers FROM customer GROUP BY DATE(created_at);
 
-<img src="images/q1.png" alt="Q1" width="250" height='400'/> &nbsp;
+<img src="https://github.com/Irfandar21/E-commerce-Database-Management-System/blob/e6c14a73e7a83408192fe82109fe7fafa6c66dca/images/q1.png.png
 
 ---
 
