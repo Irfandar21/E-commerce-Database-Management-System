@@ -116,7 +116,8 @@ created_at|	TIMESTAMP|	Product listing time (default: current timestamp)|
 Query:
 SELECT DATE(created_at) AS registration_date, COUNT(customer_id) AS total_customers FROM customer GROUP BY DATE(created_at);
 
-<img src="images/q1.png.png;
+<img src="images/q1.png" alt="Q1" width="250" height='400'/> &nbsp;
+
 ---
 
 ### Q2.  Find the total number of products listed by each seller.
