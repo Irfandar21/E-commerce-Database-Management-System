@@ -116,7 +116,7 @@ created_at|	TIMESTAMP|	Product listing time (default: current timestamp)|
 Query:
 SELECT DATE(created_at) AS registration_date, COUNT(customer_id) AS total_customers FROM customer GROUP BY DATE(created_at);
 
-<img src="images.md/q1.png" alt="Q1" width="250" height='400'/> &nbsp;
+<img src="images.md/q1.png.png" alt="Q1" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -125,7 +125,7 @@ SELECT DATE(created_at) AS registration_date, COUNT(customer_id) AS total_custom
 Query:
 SELECT s.seller_id,s.seller_name,COUNT(p.product_id) AS total_products FROM seller s LEFT JOIN product p ON s.seller_id = p.seller_id GROUP BY s.seller_id, s.seller_name;
 
-<img src="images/q2.png" alt="Q2" width="250" height='400'/> &nbsp;
+<img src="images/q2.png.png" alt="Q2" width="250" height='400'/> &nbsp;
 
 ---
 
