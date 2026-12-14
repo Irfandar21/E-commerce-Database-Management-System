@@ -170,7 +170,7 @@ SELECT p.product_id, p.product_name, SUM(oi.quantity) AS total_quantity_sold FRO
 Query:
 SELECT payment_method, SUM(amount) AS total_amount FROM payment GROUP BY payment_method;
 
-<img src="images/q7.png" alt="Q7" width="250" height='400'/> &nbsp;
+<img src="images.md/q7.png.png" alt="Q7" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -179,7 +179,7 @@ SELECT payment_method, SUM(amount) AS total_amount FROM payment GROUP BY payment
 Query:
 SELECT DATE(order_date) AS order_day, COUNT(order_id) AS total_orders FROM orders GROUP BY DATE(order_date);
 
-<img src="images/q8.png" alt="Q8" width="250" height='400'/> &nbsp;
+<img src="images.md/q8.png.png" alt="Q8" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -188,7 +188,7 @@ SELECT DATE(order_date) AS order_day, COUNT(order_id) AS total_orders FROM order
 Query:
 SELECT c.customer_id, c.customer_name, SUM(o.total_amount) AS total_order_amount FROM customer c JOIN orders o ON c.customer_id = o.customer_id GROUP BY c.customer_id, c.customer_name;
 
-<img src="images/q9.png" alt="Q9" width="250" height='400'/> &nbsp;
+<img src="images.md/q9.png.png" alt="Q9" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -197,7 +197,7 @@ SELECT c.customer_id, c.customer_name, SUM(o.total_amount) AS total_order_amount
 Query:
 SELECT payment_status, COUNT(payment_id) AS total_payments FROM payment GROUP BY payment_status;
 
-<img src="images/q10.png" alt="Q10" width="250" height='400'/> &nbsp;
+<img src="images.md/q10.png.png" alt="Q10" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -206,7 +206,7 @@ SELECT payment_status, COUNT(payment_id) AS total_payments FROM payment GROUP BY
 Query:
 SELECT c.customer_name, o.order_id FROM customer c JOIN orders o ON c.customer_id = o.customer_id;
 
-<img src="images/q11.png" alt="Q11" width="250" height='400'/> &nbsp;
+<img src="images.md/q11.png.png" alt="Q11" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -215,7 +215,7 @@ SELECT c.customer_name, o.order_id FROM customer c JOIN orders o ON c.customer_i
 Query:
 SELECT c.customer_name, o.order_id, o.order_date, o.total_amount AS order_amount FROM customer c JOIN orders o ON c.customer_id = o.customer_id;
 
-<img src="images/q12.png" alt="Q12" width="250" height='400'/> &nbsp;
+<img src="images.md/q12..png.png" alt="Q12" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -224,7 +224,7 @@ SELECT c.customer_name, o.order_id, o.order_date, o.total_amount AS order_amount
 Query:
 SELECT p.product_name, s.seller_name FROM product p JOIN seller s ON p.seller_id = s.seller_id;
 
-<img src="images/q13.png" alt="Q13" width="250" height='400'/> &nbsp;
+<img src="images.md/q13.png.png" alt="Q13" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -233,7 +233,7 @@ SELECT p.product_name, s.seller_name FROM product p JOIN seller s ON p.seller_id
 Query:
 SELECT o.order_id, c.customer_name, pay.amount AS payment_amount FROM orders o JOIN customer c ON o.customer_id = c.customer_id JOIN payment pay ON o.order_id = pay.order_id;
 
-<img src="images/q14.png" alt="Q14" width="250" height='400'/> &nbsp;
+<img src="images.md/q14.png.png" alt="Q14" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -242,7 +242,7 @@ SELECT o.order_id, c.customer_name, pay.amount AS payment_amount FROM orders o J
 Query:
 SELECT p.product_name, oi.quantity, oi.unit_price, oi.subtotal FROM order_items oi JOIN product p ON oi.product_id = p.product_id;
 
-<img src="images/q15.png" alt="Q15" width="250" height='400'/> &nbsp;
+<img src="images.md/q15.png.png" alt="Q15" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -251,7 +251,7 @@ SELECT p.product_name, oi.quantity, oi.unit_price, oi.subtotal FROM order_items 
 Query:
 SELECT c.customer_name, p.product_name, oi.quantity FROM customer c JOIN orders o ON c.customer_id = o.customer_id JOIN order_items oi ON o.order_id = oi.order_id JOIN product p ON oi.product_id = p.product_id;
 
-<img src="images/q16.png" alt="Q16" width="250" height='400'/> &nbsp;
+<img src="images.md/q16.png.png" alt="Q16" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -260,7 +260,7 @@ SELECT c.customer_name, p.product_name, oi.quantity FROM customer c JOIN orders 
 Query:
 SELECT s.seller_name, p.product_name FROM seller s JOIN product p ON s.seller_id = p.seller_id;
 
-<img src="images/q17.png" alt="Q17" width="250" height='400'/> &nbsp;
+<img src="images.md/q17.png.png" alt="Q17" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -278,7 +278,7 @@ SELECT c.customer_name, o.order_id, p.product_name, pay.payment_status FROM cust
 Query:
 SELECT c.customer_id, c.customer_name, o.order_id, o.order_date, o.total_amount FROM customer c LEFT JOIN orders o ON c.customer_id = o.customer_id;
 
-<img src="images/q19.png" alt="Q19" width="250" height='400'/> &nbsp;
+<img src="images.md/q19.png.png" alt="Q19" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -287,7 +287,7 @@ SELECT c.customer_id, c.customer_name, o.order_id, o.order_date, o.total_amount 
 Query:
 SELECT s.seller_name, p.product_name, oi.order_id, oi.quantity FROM seller s JOIN product p ON s.seller_id = p.seller_id JOIN order_items oi ON p.product_id = oi.product_id;
 
-<img src="images/q20.png" alt="Q20" width="250" height='400'/> &nbsp;
+<img src="images.md/q20.png.png" alt="Q20" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -296,7 +296,7 @@ SELECT s.seller_name, p.product_name, oi.order_id, oi.quantity FROM seller s JOI
 Query:
 SELECT product_id, product_name, price FROM product WHERE price > (SELECT AVG(price) FROM product);
 
-<img src="images/q21.png" alt="Q21" width="250" height='400'/> &nbsp;
+<img src="images.md/q21.png.png" alt="Q21" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -305,7 +305,7 @@ SELECT product_id, product_name, price FROM product WHERE price > (SELECT AVG(pr
 Query:
 SELECT customer_id, customer_name FROM customer WHERE customer_id IN (SELECT customer_id FROM orders);
 
-<img src="images/q22.png" alt="Q22" width="250" height='400'/> &nbsp;
+<img src="images.md/q22.png.png" alt="Q22" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -314,7 +314,7 @@ SELECT customer_id, customer_name FROM customer WHERE customer_id IN (SELECT cus
 Query:
 SELECT product_id, product_name, price, seller_id FROM product WHERE price > ALL (SELECT price FROM product WHERE seller_id = 1);
 
-<img src="images/q23.png" alt="Q23" width="250" height='400'/> &nbsp;
+<img src="images.md/q23.png.png" alt="Q23" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -323,7 +323,7 @@ SELECT product_id, product_name, price, seller_id FROM product WHERE price > ALL
 Query:
 SELECT c.customer_id, c.customer_name, COUNT(o.order_id) AS total_orders FROM customer c JOIN orders o ON c.customer_id = o.customer_id GROUP BY c.customer_id, c.customer_name HAVING COUNT(o.order_id) > (SELECT AVG(order_count) FROM (SELECT COUNT(order_id) AS order_count FROM orders GROUP BY customer_id) AS t);
 
-<img src="images/q24.png" alt="Q24" width="250" height='400'/> &nbsp;
+<img src="images.md/q24.png.png" alt="Q24" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -332,7 +332,7 @@ SELECT c.customer_id, c.customer_name, COUNT(o.order_id) AS total_orders FROM cu
 Query:
 SELECT seller_id, seller_name FROM seller WHERE seller_id IN (SELECT seller_id FROM product WHERE price > (SELECT AVG(price) FROM product));
 
-<img src="images/q25.png" alt="Q25" width="250" height='400'/> &nbsp;
+<img src="images.md/q25.png.png" alt="Q25" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -341,7 +341,7 @@ SELECT seller_id, seller_name FROM seller WHERE seller_id IN (SELECT seller_id F
 Query:
 SELECT c.customer_id, c.customer_name, o.order_id, o.total_amount FROM customer c JOIN orders o ON c.customer_id = o.customer_id WHERE o.total_amount = (SELECT MAX(total_amount) FROM orders);
 
-<img src="images/q26.png" alt="Q26" width="250" height='400'/> &nbsp;
+<img src="images.md/q26.png.png" alt="Q26" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -350,7 +350,7 @@ SELECT c.customer_id, c.customer_name, o.order_id, o.total_amount FROM customer 
 Query:
 SELECT p.product_id, p.product_name FROM product p WHERE NOT EXISTS (SELECT 1 FROM order_items oi WHERE oi.product_id = p.product_id);
 
-<img src="images/q27.png" alt="Q27" width="250" height='400'/> &nbsp;
+<img src="images.md/q27.png.png" alt="Q27" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -359,7 +359,7 @@ SELECT p.product_id, p.product_name FROM product p WHERE NOT EXISTS (SELECT 1 FR
 Query:
 SELECT order_id, customer_id, total_amount FROM orders WHERE total_amount > (SELECT AVG(total_amount) FROM orders);
 
-<img src="images/q28.png" alt="Q28" width="250" height='400'/> &nbsp;
+<img src="images.md/q28.png.png" alt="Q28" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -368,7 +368,7 @@ SELECT order_id, customer_id, total_amount FROM orders WHERE total_amount > (SEL
 Query:
 SELECT c.customer_id, c.customer_name, SUM(o.total_amount) AS total_spent FROM customer c JOIN orders o ON c.customer_id = o.customer_id GROUP BY c.customer_id, c.customer_name HAVING SUM(o.total_amount) > (SELECT AVG(customer_total) FROM (SELECT SUM(total_amount) AS customer_total FROM orders GROUP BY customer_id) AS t);
 
-<img src="images/q29.png" alt="Q29" width="250" height='400'/> &nbsp;
+<img src="images.md/q29.png.png" alt="Q29" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -377,7 +377,7 @@ SELECT c.customer_id, c.customer_name, SUM(o.total_amount) AS total_spent FROM c
 Query:
 SELECT product_id, product_name, price FROM product WHERE price = (SELECT MAX(price) FROM product WHERE price < (SELECT MAX(price) FROM product));
 
-<img src="images/q30.png" alt="Q30" width="250" height='400'/> &nbsp;
+<img src="images.md/q30.png.png" alt="Q30" width="250" height='400'/> &nbsp;
 
 ---
 
