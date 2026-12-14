@@ -215,7 +215,7 @@ SELECT c.customer_name, o.order_id FROM customer c JOIN orders o ON c.customer_i
 Query:
 SELECT c.customer_name, o.order_id, o.order_date, o.total_amount AS order_amount FROM customer c JOIN orders o ON c.customer_id = o.customer_id;
 
-<img src="images.md/q12..png.png" alt="Q12" width="250" height='400'/> &nbsp;
+<img src="images.md/q12.png.png" alt="Q12" width="250" height='400'/> &nbsp;
 
 ---
 
