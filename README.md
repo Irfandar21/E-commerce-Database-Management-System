@@ -269,7 +269,7 @@ SELECT s.seller_name, p.product_name FROM seller s JOIN product p ON s.seller_id
 Query:
 SELECT c.customer_name, o.order_id, p.product_name, pay.payment_status FROM customer c JOIN orders o ON c.customer_id = o.customer_id JOIN order_items oi ON o.order_id = oi.order_id JOIN product p ON oi.product_id = p.product_id JOIN payment pay ON o.order_id = pay.order_id;
 
-<img src="images/q18.png" alt="Q18" width="250" height='400'/> &nbsp;
+<img src="images.md/q18.png.png" alt="Q18" width="250" height='400'/> &nbsp;
 
 ---
 
