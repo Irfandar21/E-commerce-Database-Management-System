@@ -125,7 +125,7 @@ SELECT DATE(created_at) AS registration_date, COUNT(customer_id) AS total_custom
 Query:
 SELECT s.seller_id,s.seller_name,COUNT(p.product_id) AS total_products FROM seller s LEFT JOIN product p ON s.seller_id = p.seller_id GROUP BY s.seller_id, s.seller_name;
 
-<img src="images/q2.png.png" alt="Q2" width="250" height='400'/> &nbsp;
+<img src="images.md/q2.png.png" alt="Q2" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -134,7 +134,7 @@ SELECT s.seller_id,s.seller_name,COUNT(p.product_id) AS total_products FROM sell
 Query:
 SELECT s.seller_id, s.seller_name, ROUND(AVG(p.price), 2) AS avg_price FROM seller s JOIN product p ON s.seller_id = p.seller_id GROUP BY s.seller_id, s.seller_name;
 
-<img src="images/q3.png" alt="Q3" width="250" height='400'/> &nbsp;
+<img src="images.md/q3.png.png" alt="Q3" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -143,7 +143,7 @@ SELECT s.seller_id, s.seller_name, ROUND(AVG(p.price), 2) AS avg_price FROM sell
 Query:
 SELECT c.customer_id, c.customer_name, COUNT(o.order_id) AS total_orders FROM customer c LEFT JOIN orders o ON c.customer_id = o.customer_id GROUP BY c.customer_id, c.customer_name;
 
-<img src="images/q4.png" alt="Q4" width="250" height='400'/> &nbsp;
+<img src="images.md/q4.png.png" alt="Q4" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -152,7 +152,7 @@ SELECT c.customer_id, c.customer_name, COUNT(o.order_id) AS total_orders FROM cu
 Query:
 SELECT s.seller_id, s.seller_name, SUM(oi.subtotal) AS total_revenue FROM seller s JOIN product p ON s.seller_id = p.seller_id JOIN order_items oi ON p.product_id = oi.product_id GROUP BY s.seller_id, s.seller_name;
 
-<img src="images/q5.png" alt="Q5" width="250" height='400'/> &nbsp;
+<img src="images.md/q5.png.png" alt="Q5" width="250" height='400'/> &nbsp;
 
 ---
 
@@ -161,7 +161,7 @@ SELECT s.seller_id, s.seller_name, SUM(oi.subtotal) AS total_revenue FROM seller
 Query:
 SELECT p.product_id, p.product_name, SUM(oi.quantity) AS total_quantity_sold FROM product p JOIN order_items oi ON p.product_id = oi.product_id GROUP BY p.product_id, p.product_name;
 
-<img src="images/q6.png" alt="Q6" width="250" height='400'/> &nbsp;
+<img src="images.md/q6.png.png" alt="Q6" width="250" height='400'/> &nbsp;
 
 ---
 
